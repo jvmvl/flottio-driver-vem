@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "93548387998",
+    "project_id": "flottio-driver-mobile",
+    "storage_bucket": "flottio-driver-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:93548387998:android:e65193591e641b38b0a58f",
+        "android_client_info": {
+          "package_name": "com.flottio.driver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcUnfCkF9oAN8YGyC2H9oJnwp6w1SV9gw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:93548387998:android:7154bad093c714f7b0a58f",
+        "android_client_info": {
+          "package_name": "com.flottio.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcUnfCkF9oAN8YGyC2H9oJnwp6w1SV9gw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:93548387998:android:fb5286155a379a79b0a58f",
+        "android_client_info": {
+          "package_name": "com.synapsisks.ecodrive"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcUnfCkF9oAN8YGyC2H9oJnwp6w1SV9gw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
