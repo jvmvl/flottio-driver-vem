@@ -1,38 +1,53 @@
-# [Traccar Manager app](https://www.traccar.org/manager)
+# EcoDrive & JMP
 
-[![Get it on Google Play](https://www.tananaev.com/badges/google-play.svg)](https://play.google.com/store/apps/details?id=org.traccar.manager) [![Download on the App Store](https://www.tananaev.com/badges/app-store.svg)](https://itunes.apple.com/app/traccar-manager/id1113966562)
+Dedicated mobile companion app for **VEM** drivers, powered by the [Flottio](https://flottio.com) telematics platform by **Synapsis KS Morocco**.
 
 ## Overview
 
-Traccar Manager is the official mobile app for managing and monitoring your GPS tracking devices with [Traccar](https://github.com/traccar/traccar), the open-source GPS tracking platform.
+**EcoDrive & JMP** connects directly to the VEM driver workspace (`https://driver.vem.flottio.com`) without requiring manual workspace configuration, giving drivers a fast native mobile experience for eco-driving performance and journey management.
 
-- **Live Tracking**: View the real-time location of all your devices on an interactive map.
-- **Device Management**: Add, edit, or remove devices directly from your mobile device.
-- **Event Notifications**: Receive alerts for geofence crossings, device status changes, and more.
-- **History and Reports**: Review past routes and generate trip history for any device.
-- **Secure and Private**: All your data stays on your own server—no third-party access.
+### Key Features
 
-Connect the app to your Traccar Server, log in with your credentials, and instantly manage and monitor your fleet or personal devices from anywhere.
+- **Eco-Driving & Performance Hub**: Track driving scores, assigned vehicle status, odometer readings, and Defensive Driving Certificate (DDC) validity.
+- **Journey Management Plans (JMP)**: Manage scheduled trips with list and calendar views, submission tracking, and approval notifications.
+- **Coaching & DDC Simulations**: Access eco-driving best practices, video guides, and DDC practice simulations.
+- **Fuel Fill-Up Logging**: Record refuel entries with quantity, price, odometer reading, station, and payment details.
+- **Fleet Rankings**: View weekly eco-driving standings and track progress over time.
+- **Native Capabilities**: Push notifications (Firebase Cloud Messaging), biometric token storage, geolocation & camera permissions, and native report sharing.
 
-Don't have a Traccar server yet? [Try the live demo](https://www.traccar.org/demo-server/) or see the [installation guides](https://www.traccar.org/install-vps/) to set up your own for free.
+## App Configuration
 
-| Manager App |
-|---|
-| <img src=".github/screenshot.png" alt="Traccar Manager app" width="200"> |
+| Setting | Value |
+| :--- | :--- |
+| **Display Name** | `EcoDrive & JMP` |
+| **Android `applicationId`** | `com.synapsisks.ecodrive` |
+| **iOS Bundle Identifier** | `com.synapsisks.ecodrive` |
+| **OAuth / Deep-Link Scheme** | `com.synapsisks.ecodrive` |
+| **Target Workspace** | `vem` (`https://driver.vem.flottio.com`) |
+| **Firebase Project** | `flottio-driver-mobile` |
 
-## Build
+## Development & Build
 
-Standard Flutter project:
+Install dependencies and run locally:
 
 ```shell
 flutter pub get
 flutter run
 ```
 
-## Team
+Run static analysis and unit tests:
 
-- Anton Tananaev ([anton@traccar.org](mailto:anton@traccar.org))
+```shell
+flutter analyze
+flutter test
+```
 
-## License
+Build a signed Android App Bundle (`.aab`) for Google Play (requires `android/key.properties`):
 
-Apache License, Version 2.0. See [LICENSE.txt](https://github.com/traccar/traccar-manager/blob/master/LICENSE.txt) for details.
+```shell
+flutter build appbundle --release
+```
+
+## Publisher
+
+**Synapsis KS Morocco** — [https://flottio.com](https://flottio.com)
